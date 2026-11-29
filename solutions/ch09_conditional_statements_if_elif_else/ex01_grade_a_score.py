@@ -1,0 +1,18 @@
+# Python Won't Bite, Part 1
+# Chapter 9: Conditional Statements (if / elif / else)
+# Your Turn â€” 1. Grade a score
+
+score = 73
+
+if score >= 90:
+    grade = "A"
+elif score >= 80:
+    grade = "B"
+elif score >= 70:
+    grade = "C"
+elif score >= 60:
+    grade = "D"
+else:
+    grade = "F"
+
+print(f"A score of {score} earns a {grade}.")

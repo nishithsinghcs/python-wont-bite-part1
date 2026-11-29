@@ -1,0 +1,17 @@
+# Only needed for a handful of chapters; everything else is standard library.
+
+# Chapter 12 (imports) and Chapter 22 (APIs)
+requests>=2.32,<3
+
+# Chapter 12 (import aliases) and the pandas comparison in Chapter 18
+numpy>=2.0,<3
+pandas>=2.2,<4
+
+# Chapter 22: the FastAPI server (includes uvicorn)
+fastapi[standard]>=0.115,<1
+
+# Chapter 24: testing
+pytest>=8.0,<10
+
+# Chapters 1 and 20: Jupyter notebooks (optional)
+notebook>=7.0,<8

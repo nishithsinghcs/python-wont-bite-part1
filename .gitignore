@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+myenv/
+
+# Files the examples create when you run them
+copy.jpg
+notes.txt
+newfile.txt
+log.txt
+run.log
+settings.conf
+response.json
+sales.csv
+sales_report.txt
+server.log
+log_report.txt
+orders.json
+orders.db
+orders_report.txt
+messy_sales.csv
+quality_report.txt
+
+# Editors and OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

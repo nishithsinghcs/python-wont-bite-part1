@@ -1,0 +1,9 @@
+# Python Won't Bite, Part 1
+# Chapter 16: The Shape of Real Data
+# 1. A Dataset Is a List of Dictionaries
+
+sales = [
+    {"region": "North", "product": "Notebook", "amount": 120.00},
+    {"region": "South", "product": "Pen",      "amount": 80.50},
+    {"region": "North", "product": "Lamp",     "amount": 45.25},
+]
