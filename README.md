@@ -1,6 +1,6 @@
 # Python Won't Bite — Part 1
 
-Companion code for the book **_Python Won't Bite, Part 1_** by Nishith Singh.
+Companion code for the book **_Python Won't Bite, Part 1_** by Nishith Singh ([nishithsingh.com](https://www.nishithsingh.com/)).
 
 Every runnable example in the book, organised chapter by chapter, with the four
 end-to-end projects and the worked solutions to every *Your Turn* exercise.
