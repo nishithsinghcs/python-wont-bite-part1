@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 19: Loose Ends That Will Trip You Up
-# 5. How to Read a Traceback â€” The fix
+# 5. How to Read a Traceback — The fix
 
 def clean_number(text):
     text = text.strip().replace(",", "")

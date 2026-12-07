@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 23: Storing Data with SQL
-# Your Turn â€” 2. Filter safely
+# Your Turn — 2. Filter safely
 
 import sqlite3
 

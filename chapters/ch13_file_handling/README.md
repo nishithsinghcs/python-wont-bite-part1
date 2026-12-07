@@ -16,10 +16,10 @@ Code from *Python Won't Bite, Part 1*.
 | [`08_checking_whether_a_file_exists.py`](08_checking_whether_a_file_exists.py) | 7. Checking Whether a File Exists |
 | [`09_deleting_a_file.py`](09_deleting_a_file.py) | 8. Deleting a File |
 | [`10_working_with_directories.py`](10_working_with_directories.py) | 9. Working With Directories |
-| [`11_reading_a_csv_file_properly.py`](11_reading_a_csv_file_properly.py) | 10. Real-Life Scenarios â€” Reading a CSV file properly |
-| [`12_writing_logs_in_an_automation_script.py`](12_writing_logs_in_an_automation_script.py) | 10. Real-Life Scenarios â€” Writing logs in an automation script |
-| [`13_creating_a_configuration_file.py`](13_creating_a_configuration_file.py) | 10. Real-Life Scenarios â€” Creating a configuration file |
-| [`14_storing_api_results_as_json.py`](14_storing_api_results_as_json.py) | 10. Real-Life Scenarios â€” Storing API results as JSON |
+| [`11_reading_a_csv_file_properly.py`](11_reading_a_csv_file_properly.py) | 10. Real-Life Scenarios — Reading a CSV file properly |
+| [`12_writing_logs_in_an_automation_script.py`](12_writing_logs_in_an_automation_script.py) | 10. Real-Life Scenarios — Writing logs in an automation script |
+| [`13_creating_a_configuration_file.py`](13_creating_a_configuration_file.py) | 10. Real-Life Scenarios — Creating a configuration file |
+| [`14_storing_api_results_as_json.py`](14_storing_api_results_as_json.py) | 10. Real-Life Scenarios — Storing API results as JSON |
 
 ## Supporting files
 

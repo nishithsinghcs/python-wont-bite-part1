@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 21: Regular Expressions
+# Solutions — Chapter 21: Regular Expressions
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

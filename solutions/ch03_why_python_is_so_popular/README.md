@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 3: Why Python is So Popular
+# Solutions — Chapter 3: Why Python is So Popular
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 21: Regular Expressions
-# 6. Real Cleaning Jobs â€” Pulling numbers out of messy currency
+# 6. Real Cleaning Jobs — Pulling numbers out of messy currency
 
 import re
 

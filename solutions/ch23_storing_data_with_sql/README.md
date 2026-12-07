@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 23: Storing Data with SQL
+# Solutions — Chapter 23: Storing Data with SQL
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

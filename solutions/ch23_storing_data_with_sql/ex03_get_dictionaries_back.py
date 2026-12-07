@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 23: Storing Data with SQL
-# Your Turn â€” 3. Get dictionaries back
+# Your Turn — 3. Get dictionaries back
 
 import sqlite3
 

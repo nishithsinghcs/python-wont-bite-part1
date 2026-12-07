@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 6: Variables in Python
-# Your Turn â€” 1. Fix the bad names
+# Your Turn — 1. Fix the bad names
 
 second_place = "Ravi"
 user_email = "ravi@example.com"

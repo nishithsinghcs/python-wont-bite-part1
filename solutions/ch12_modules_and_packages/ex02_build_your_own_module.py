@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 12: Modules and Packages
-# Your Turn â€” 2. Build your own module
+# Your Turn — 2. Build your own module
 
 # --- this would live in helpers.py ---
 def shout(text):

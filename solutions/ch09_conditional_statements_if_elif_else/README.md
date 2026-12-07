@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 9: Conditional Statements (if / elif / else)
+# Solutions — Chapter 9: Conditional Statements (if / elif / else)
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 9: Conditional Statements (if / elif / else)
-# 9. Real-Life Scenarios â€” Categorizing data
+# 9. Real-Life Scenarios — Categorizing data
 
 temperature = 31
 

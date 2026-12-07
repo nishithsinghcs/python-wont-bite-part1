@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 24: Testing Your Code
-# 7. Testing a Whole Pipeline on Known Numbers â€” When Several Tests Need the Same Data
+# 7. Testing a Whole Pipeline on Known Numbers — When Several Tests Need the Same Data
 
 import pytest
 

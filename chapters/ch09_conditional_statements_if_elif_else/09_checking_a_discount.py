@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 9: Conditional Statements (if / elif / else)
-# 9. Real-Life Scenarios â€” Checking a discount
+# 9. Real-Life Scenarios — Checking a discount
 
 total = 250
 is_member = True

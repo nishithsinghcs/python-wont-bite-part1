@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 24: Testing Your Code
-# Your Turn â€” 2. Test the empty case
+# Your Turn — 2. Test the empty case
 
 def highest(values):
     if not values:

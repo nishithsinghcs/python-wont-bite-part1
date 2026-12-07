@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 6: Variables in Python
+# Solutions — Chapter 6: Variables in Python
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

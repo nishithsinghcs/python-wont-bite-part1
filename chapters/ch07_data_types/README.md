@@ -11,10 +11,10 @@ Code from *Python Won't Bite, Part 1*.
 | [`03_float_float_decimal_numbers.py`](03_float_float_decimal_numbers.py) | 2. Float (float) — Decimal Numbers |
 | [`04_boolean_bool_true_false.py`](04_boolean_bool_true_false.py) | 3. Boolean (bool) — True / False |
 | [`05_string_str_text_data.py`](05_string_str_text_data.py) | 4. String (str) — Text Data |
-| [`06_useful_string_methods.py`](06_useful_string_methods.py) | 4. String (str) — Text Data â€” Useful String Methods |
-| [`07_f_strings_the_modern_way_to_build_text.py`](07_f_strings_the_modern_way_to_build_text.py) | 4. String (str) — Text Data â€” f-strings — the Modern Way to Build Text |
-| [`08_f_strings_the_modern_way_to_build_text.py`](08_f_strings_the_modern_way_to_build_text.py) | 4. String (str) — Text Data â€” f-strings — the Modern Way to Build Text |
-| [`09_slicing_taking_part_of_a_string.py`](09_slicing_taking_part_of_a_string.py) | 4. String (str) — Text Data â€” Slicing — Taking Part of a String |
+| [`06_useful_string_methods.py`](06_useful_string_methods.py) | 4. String (str) — Text Data — Useful String Methods |
+| [`07_f_strings_the_modern_way_to_build_text.py`](07_f_strings_the_modern_way_to_build_text.py) | 4. String (str) — Text Data — f-strings — the Modern Way to Build Text |
+| [`08_f_strings_the_modern_way_to_build_text.py`](08_f_strings_the_modern_way_to_build_text.py) | 4. String (str) — Text Data — f-strings — the Modern Way to Build Text |
+| [`09_slicing_taking_part_of_a_string.py`](09_slicing_taking_part_of_a_string.py) | 4. String (str) — Text Data — Slicing — Taking Part of a String |
 | [`10_list_list_ordered_mutable_collection.py`](10_list_list_ordered_mutable_collection.py) | 5. List (list) — Ordered, Mutable Collection |
 | [`11_tuple_tuple_ordered_immutable_collection.py`](11_tuple_tuple_ordered_immutable_collection.py) | 6. Tuple (tuple) — Ordered, Immutable Collection |
 | [`12_tuple_tuple_ordered_immutable_collection.py`](12_tuple_tuple_ordered_immutable_collection.py) | 6. Tuple (tuple) — Ordered, Immutable Collection |

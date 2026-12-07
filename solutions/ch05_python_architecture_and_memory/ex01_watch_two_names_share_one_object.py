@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 5: Python Architecture and Memory Management
-# Your Turn â€” 1. Watch two names share one object
+# Your Turn — 1. Watch two names share one object
 
 first = [1, 2, 3]
 second = first

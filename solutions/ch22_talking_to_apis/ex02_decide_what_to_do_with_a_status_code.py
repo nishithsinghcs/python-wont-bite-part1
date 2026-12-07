@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 22: Talking to APIs
-# Your Turn â€” 2. Decide what to do with a status code
+# Your Turn — 2. Decide what to do with a status code
 
 def what_to_do(code):
     if 200 <= code < 300:

@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 20: Working in a Notebook
+# Solutions — Chapter 20: Working in a Notebook
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

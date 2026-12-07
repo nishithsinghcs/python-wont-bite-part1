@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 21: Regular Expressions
-# Your Turn â€” 2. Validate a reference code
+# Your Turn — 2. Validate a reference code
 
 import re
 

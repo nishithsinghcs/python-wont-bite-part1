@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 16: The Shape of Real Data
-# Your Turn â€” 3. Rank the top sellers
+# Your Turn — 3. Rank the top sellers
 
 from collections import Counter
 

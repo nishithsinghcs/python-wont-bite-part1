@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 13: File Handling
-# Your Turn â€” 2. Append a log entry safely
+# Your Turn — 2. Append a log entry safely
 
 with open("run.log", "w") as f:
     f.write("first run\n")

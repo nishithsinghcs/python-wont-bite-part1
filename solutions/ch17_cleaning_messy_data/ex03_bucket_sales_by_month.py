@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 17: Cleaning Messy Data
-# Your Turn â€” 3. Bucket sales by month
+# Your Turn — 3. Bucket sales by month
 
 from collections import defaultdict
 

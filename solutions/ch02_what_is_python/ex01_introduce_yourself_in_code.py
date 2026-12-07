@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 2: What is Python?
-# Your Turn â€” 1. Introduce yourself in code
+# Your Turn — 1. Introduce yourself in code
 
 name = "Nishith"
 city = "Dallas"

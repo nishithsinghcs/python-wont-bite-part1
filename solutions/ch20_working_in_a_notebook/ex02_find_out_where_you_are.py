@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 20: Working in a Notebook
-# Your Turn â€” 2. Find out where you are
+# Your Turn — 2. Find out where you are
 
 import os
 

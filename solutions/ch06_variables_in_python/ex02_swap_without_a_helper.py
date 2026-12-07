@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 6: Variables in Python
-# Your Turn â€” 2. Swap without a helper
+# Your Turn — 2. Swap without a helper
 
 a = "left"
 b = "right"

@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 1: Python Setup — Local and Online Environment
+# Solutions — Chapter 1: Python Setup — Local and Online Environment
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 13: File Handling
-# 10. Real-Life Scenarios â€” Storing API results as JSON
+# 10. Real-Life Scenarios — Storing API results as JSON
 
 import json
 

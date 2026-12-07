@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 17: Cleaning Messy Data
-# Your Turn â€” 2. Work out a date range
+# Your Turn — 2. Work out a date range
 
 from datetime import datetime
 

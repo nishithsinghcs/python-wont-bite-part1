@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 11: Functions
-# Your Turn â€” 2. Make it reusable
+# Your Turn — 2. Make it reusable
 
 def initials(full_name):
     """Turn a full name into dotted initials."""

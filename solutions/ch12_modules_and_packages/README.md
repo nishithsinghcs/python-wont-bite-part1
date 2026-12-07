@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 12: Modules and Packages
+# Solutions — Chapter 12: Modules and Packages
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

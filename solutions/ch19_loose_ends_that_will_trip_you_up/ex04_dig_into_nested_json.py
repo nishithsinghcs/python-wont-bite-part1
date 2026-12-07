@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 19: Loose Ends That Will Trip You Up
-# Your Turn â€” 4. Dig into nested JSON
+# Your Turn — 4. Dig into nested JSON
 
 import json
 

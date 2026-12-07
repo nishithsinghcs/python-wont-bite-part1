@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 21: Regular Expressions
-# 6. Real Cleaning Jobs â€” Collapsing repeated whitespace
+# 6. Real Cleaning Jobs — Collapsing repeated whitespace
 
 import re
 

@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 7: Data Types
+# Solutions — Chapter 7: Data Types
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

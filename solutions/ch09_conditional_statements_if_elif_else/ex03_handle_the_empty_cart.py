@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 9: Conditional Statements (if / elif / else)
-# Your Turn â€” 3. Handle the empty cart
+# Your Turn — 3. Handle the empty cart
 
 cart = []
 

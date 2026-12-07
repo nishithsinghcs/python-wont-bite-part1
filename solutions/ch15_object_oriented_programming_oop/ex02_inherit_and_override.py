@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 15: Object-Oriented Programming (OOP)
-# Your Turn â€” 2. Inherit and override
+# Your Turn — 2. Inherit and override
 
 class Employee:
     def __init__(self, name):

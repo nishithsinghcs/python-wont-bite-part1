@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 14: Exception Handling
-# Your Turn â€” 1. Survive bad input
+# Your Turn — 1. Survive bad input
 
 value = "twelve"
 

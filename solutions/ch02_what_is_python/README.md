@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 2: What is Python?
+# Solutions — Chapter 2: What is Python?
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

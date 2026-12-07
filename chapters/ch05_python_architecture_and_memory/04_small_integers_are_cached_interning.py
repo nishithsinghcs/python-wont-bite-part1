@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 5: Python Architecture and Memory Management
-# Basics of the Python Memory Model â€” Small Integers Are Cached (“Interning”)
+# Basics of the Python Memory Model — Small Integers Are Cached (“Interning”)
 
 a = 5
 b = 5

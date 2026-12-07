@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 24: Testing Your Code
-# Your Turn â€” 1. Test a discount rule
+# Your Turn — 1. Test a discount rule
 
 def discount(total):
     if total > 200:

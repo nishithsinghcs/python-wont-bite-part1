@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 6: Variables in Python
-# Variable Naming Rules â€” Valid Variable Names
+# Variable Naming Rules — Valid Variable Names
 
 first_name = "John"  # snake_case (recommended)
 age2 = 22  # letters and numbers (number not at the start)

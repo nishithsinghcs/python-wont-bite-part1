@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 21: Regular Expressions
-# 6. Real Cleaning Jobs â€” Checking the shape of an identifier
+# 6. Real Cleaning Jobs — Checking the shape of an identifier
 
 import re
 

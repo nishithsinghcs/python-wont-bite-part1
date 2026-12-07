@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 17: Cleaning Messy Data
+# Solutions — Chapter 17: Cleaning Messy Data
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

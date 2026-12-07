@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 15: Object-Oriented Programming (OOP)
-# 8. The Four Pillars of OOP â€” 1. Encapsulation
+# 8. The Four Pillars of OOP — 1. Encapsulation
 
 class BankAccount:
     def __init__(self):

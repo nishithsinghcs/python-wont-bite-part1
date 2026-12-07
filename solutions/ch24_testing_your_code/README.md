@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 24: Testing Your Code
+# Solutions — Chapter 24: Testing Your Code
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 10: Loops (for and while)
-# Your Turn â€” 1. Total up a cart
+# Your Turn — 1. Total up a cart
 
 prices = [12.99, 4.50, 23.00, 8.75]
 

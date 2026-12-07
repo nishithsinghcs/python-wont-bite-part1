@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 13: File Handling
-# 10. Real-Life Scenarios â€” Reading a CSV file properly
+# 10. Real-Life Scenarios — Reading a CSV file properly
 
 import csv
 

@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 10: Loops (for and while)
+# Solutions — Chapter 10: Loops (for and while)
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

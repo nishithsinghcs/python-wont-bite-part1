@@ -18,7 +18,7 @@ Code from *Python Won't Bite, Part 1*.
 | [`10_json_the_other_data_format.py`](10_json_the_other_data_format.py) | 4. JSON: the Other Data Format |
 | [`11_json_the_other_data_format.py`](11_json_the_other_data_format.py) | 4. JSON: the Other Data Format |
 | [`12_how_to_read_a_traceback.py`](12_how_to_read_a_traceback.py) | 5. How to Read a Traceback |
-| [`13_the_fix.py`](13_the_fix.py) | 5. How to Read a Traceback â€” The fix |
+| [`13_the_fix.py`](13_the_fix.py) | 5. How to Read a Traceback — The fix |
 | [`14_two_commands_worth_remembering.py`](14_two_commands_worth_remembering.py) | 6. Two Commands Worth Remembering |
 
 ## How to run

@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 14: Exception Handling
-# 8. Real-Life Scenarios â€” Reading a file that may not exist
+# 8. Real-Life Scenarios — Reading a file that may not exist
 
 try:
     with open("missing.txt") as f:

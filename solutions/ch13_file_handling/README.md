@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 13: File Handling
+# Solutions — Chapter 13: File Handling
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

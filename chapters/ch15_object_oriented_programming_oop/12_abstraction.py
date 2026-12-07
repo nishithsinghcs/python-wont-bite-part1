@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 15: Object-Oriented Programming (OOP)
-# 8. The Four Pillars of OOP â€” 4. Abstraction
+# 8. The Four Pillars of OOP — 4. Abstraction
 
 from abc import ABC, abstractmethod
 

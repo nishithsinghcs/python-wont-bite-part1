@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 8: Operators
+# Solutions — Chapter 8: Operators
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

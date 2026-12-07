@@ -14,9 +14,9 @@ Code from *Python Won't Bite, Part 1*.
 | [`06_what_counts_as_true.py`](06_what_counts_as_true.py) | 6. What Counts as True? |
 | [`07_the_one_line_conditional_ternary.py`](07_the_one_line_conditional_ternary.py) | 7. The One-Line Conditional (Ternary) |
 | [`08_the_match_statement_python_3_10.py`](08_the_match_statement_python_3_10.py) | 8. The match Statement (Python 3.10+) |
-| [`09_checking_a_discount.py`](09_checking_a_discount.py) | 9. Real-Life Scenarios â€” Checking a discount |
-| [`10_validating_input.py`](10_validating_input.py) | 9. Real-Life Scenarios â€” Validating input |
-| [`11_categorizing_data.py`](11_categorizing_data.py) | 9. Real-Life Scenarios â€” Categorizing data |
+| [`09_checking_a_discount.py`](09_checking_a_discount.py) | 9. Real-Life Scenarios — Checking a discount |
+| [`10_validating_input.py`](10_validating_input.py) | 9. Real-Life Scenarios — Validating input |
+| [`11_categorizing_data.py`](11_categorizing_data.py) | 9. Real-Life Scenarios — Categorizing data |
 
 ## How to run
 

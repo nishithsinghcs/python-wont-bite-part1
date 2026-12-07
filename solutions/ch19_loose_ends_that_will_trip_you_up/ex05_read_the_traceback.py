@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 19: Loose Ends That Will Trip You Up
-# Your Turn â€” 5. Read the traceback
+# Your Turn — 5. Read the traceback
 
 def ratio(a, b):
     return a / b

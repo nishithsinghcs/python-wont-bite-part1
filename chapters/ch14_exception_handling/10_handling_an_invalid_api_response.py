@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 14: Exception Handling
-# 8. Real-Life Scenarios â€” Handling an invalid API response
+# 8. Real-Life Scenarios — Handling an invalid API response
 
 import json
 

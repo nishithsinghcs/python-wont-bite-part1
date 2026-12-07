@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 21: Regular Expressions
-# 6. Real Cleaning Jobs â€” Parsing a log file
+# 6. Real Cleaning Jobs — Parsing a log file
 
 import re
 from collections import Counter

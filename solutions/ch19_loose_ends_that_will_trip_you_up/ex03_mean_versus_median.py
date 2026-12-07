@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 19: Loose Ends That Will Trip You Up
-# Your Turn â€” 3. Mean versus median
+# Your Turn — 3. Mean versus median
 
 import statistics
 

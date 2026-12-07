@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 12: Modules and Packages
-# Your Turn â€” 1. Use the standard library
+# Your Turn — 1. Use the standard library
 
 import datetime
 import random

@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 16: The Shape of Real Data
-# Your Turn â€” 2. Group and total
+# Your Turn — 2. Group and total
 
 from collections import defaultdict
 

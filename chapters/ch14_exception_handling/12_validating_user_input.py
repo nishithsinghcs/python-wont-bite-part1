@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 14: Exception Handling
-# 8. Real-Life Scenarios â€” Validating user input
+# 8. Real-Life Scenarios — Validating user input
 
 try:
     age = int(input("Enter age: "))

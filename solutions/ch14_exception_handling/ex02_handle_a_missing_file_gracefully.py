@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 14: Exception Handling
-# Your Turn â€” 2. Handle a missing file gracefully
+# Your Turn — 2. Handle a missing file gracefully
 
 try:
     with open("settings_that_do_not_exist.conf") as f:

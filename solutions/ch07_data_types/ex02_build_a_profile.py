@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 7: Data Types
-# Your Turn â€” 2. Build a profile
+# Your Turn — 2. Build a profile
 
 person = {
     "name": "Ada",

@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 8: Operators
-# Your Turn â€” 1. Split the bill
+# Your Turn — 1. Split the bill
 
 bill = 247.50
 people = 4

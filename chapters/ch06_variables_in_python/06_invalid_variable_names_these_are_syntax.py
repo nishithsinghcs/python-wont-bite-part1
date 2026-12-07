@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 6: Variables in Python
-# Variable Naming Rules â€” Invalid Variable Names (These Are Syntax Errors)
+# Variable Naming Rules — Invalid Variable Names (These Are Syntax Errors)
 
 2age = 20              # starts with a number
 first-name = "Doe"  # hyphens are not allowed

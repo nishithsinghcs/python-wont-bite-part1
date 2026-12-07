@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 1: Python Setup — Local and Online Environment
-# Your Turn â€” 1. Prove your setup works
+# Your Turn — 1. Prove your setup works
 
 import sys
 

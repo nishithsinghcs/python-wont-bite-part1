@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 11: Functions
+# Solutions — Chapter 11: Functions
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

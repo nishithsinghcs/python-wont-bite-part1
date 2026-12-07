@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 15: Object-Oriented Programming (OOP)
-# Your Turn â€” 1. Model a bank account
+# Your Turn — 1. Model a bank account
 
 class SavingsAccount:
     def __init__(self, opening_balance=0):

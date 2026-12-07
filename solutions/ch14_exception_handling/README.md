@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 14: Exception Handling
+# Solutions — Chapter 14: Exception Handling
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

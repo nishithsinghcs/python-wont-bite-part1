@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 24: Testing Your Code
-# 6. Test the Edges, Not the Middle â€” Writing That Test Once Instead of Four Times
+# 6. Test the Edges, Not the Middle — Writing That Test Once Instead of Four Times
 
 import pytest
 

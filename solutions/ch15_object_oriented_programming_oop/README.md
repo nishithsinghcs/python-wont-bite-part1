@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 15: Object-Oriented Programming (OOP)
+# Solutions — Chapter 15: Object-Oriented Programming (OOP)
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

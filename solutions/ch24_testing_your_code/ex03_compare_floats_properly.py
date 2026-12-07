@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 24: Testing Your Code
-# Your Turn â€” 3. Compare floats properly
+# Your Turn — 3. Compare floats properly
 
 from math import isclose
 

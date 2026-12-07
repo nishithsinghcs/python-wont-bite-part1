@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 23: Storing Data with SQL
-# Your Turn â€” 1. Build a table and total it
+# Your Turn — 1. Build a table and total it
 
 import sqlite3
 

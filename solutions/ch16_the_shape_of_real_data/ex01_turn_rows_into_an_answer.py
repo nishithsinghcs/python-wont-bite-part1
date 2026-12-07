@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 16: The Shape of Real Data
-# Your Turn â€” 1. Turn rows into an answer
+# Your Turn — 1. Turn rows into an answer
 
 sales = [
     {"region": "North", "amount": 120.0},

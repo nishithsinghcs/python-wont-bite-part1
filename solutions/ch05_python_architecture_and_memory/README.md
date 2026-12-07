@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 5: Python Architecture and Memory Management
+# Solutions — Chapter 5: Python Architecture and Memory Management
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

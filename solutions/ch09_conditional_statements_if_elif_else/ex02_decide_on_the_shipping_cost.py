@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 9: Conditional Statements (if / elif / else)
-# Your Turn â€” 2. Decide on the shipping cost
+# Your Turn — 2. Decide on the shipping cost
 
 order_total = 32.00
 is_member = True

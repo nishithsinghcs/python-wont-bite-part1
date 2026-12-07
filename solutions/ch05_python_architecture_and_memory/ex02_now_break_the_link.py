@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 5: Python Architecture and Memory Management
-# Your Turn â€” 2. Now break the link
+# Your Turn — 2. Now break the link
 
 first = [1, 2, 3]
 second = first[:]

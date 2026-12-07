@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 21: Regular Expressions
-# Your Turn â€” 3. Split a name into parts
+# Your Turn — 3. Split a name into parts
 
 import re
 

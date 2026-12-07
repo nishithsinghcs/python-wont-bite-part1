@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 4: How Python Works Behind the Scenes
+# Solutions — Chapter 4: How Python Works Behind the Scenes
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

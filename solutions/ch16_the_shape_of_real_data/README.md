@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 16: The Shape of Real Data
+# Solutions — Chapter 16: The Shape of Real Data
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

@@ -1,4 +1,4 @@
-# Solutions â€” Chapter 19: Loose Ends That Will Trip You Up
+# Solutions — Chapter 19: Loose Ends That Will Trip You Up
 
 Compare, do not copy. If your version works and reads clearly, it is right.
 

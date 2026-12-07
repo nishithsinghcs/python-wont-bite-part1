@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 13: File Handling
-# Your Turn â€” 1. Write then read
+# Your Turn — 1. Write then read
 
 with open("notes.txt", "w") as f:
     f.write("Learn the basics\n")

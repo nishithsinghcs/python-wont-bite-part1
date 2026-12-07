@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 7: Data Types
-# 4. String (str) — Text Data â€” f-strings — the Modern Way to Build Text
+# 4. String (str) — Text Data — f-strings — the Modern Way to Build Text
 
 name = "Nishith"
 age = 30

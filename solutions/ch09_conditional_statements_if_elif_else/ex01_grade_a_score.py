@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 9: Conditional Statements (if / elif / else)
-# Your Turn â€” 1. Grade a score
+# Your Turn — 1. Grade a score
 
 score = 73
 

@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 9: Conditional Statements (if / elif / else)
-# 9. Real-Life Scenarios â€” Validating input
+# 9. Real-Life Scenarios — Validating input
 
 username = "nish"
 

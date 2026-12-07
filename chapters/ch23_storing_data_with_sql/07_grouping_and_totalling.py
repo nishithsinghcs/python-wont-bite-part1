@@ -1,6 +1,6 @@
 # Python Won't Bite, Part 1
 # Chapter 23: Storing Data with SQL
-# 5. The SQL You Actually Need â€” Grouping and totalling
+# 5. The SQL You Actually Need — Grouping and totalling
 
 import sqlite3
 conn = sqlite3.connect(":memory:"); cur = conn.cursor()
