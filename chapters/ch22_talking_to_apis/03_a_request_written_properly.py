@@ -9,7 +9,7 @@ def fetch_json(url):
     """Fetch and decode JSON, treating any 2xx as success."""
     try:
         response = requests.get(url, timeout=10)
-        response.raise_for_status()    # raises on 4xx and 5xx, silent on 2xx
+        response.raise_for_status()  # raises on 4xx/5xx
     except requests.exceptions.HTTPError as e:
         print("The server refused the request:", e)
         return None

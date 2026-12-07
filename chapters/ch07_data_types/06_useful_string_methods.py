@@ -4,7 +4,7 @@
 
 text = "  Hello Python  "
 
-print(text.strip())          # Hello Python  - removes outer spaces
+print(text.strip())  # Hello Python - outer spaces gone
 print(text.strip().upper())  # HELLO PYTHON
 print(text.strip().lower())  # hello python
 print("a,b,c".split(","))    # ['a', 'b', 'c']

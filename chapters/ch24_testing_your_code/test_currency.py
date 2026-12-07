@@ -4,8 +4,9 @@
 # Built from the book's examples, without the manual check loop.
 
 def clean_number(text):
-    text = text.strip().replace(",", "").replace("$", "")   # the fix
-    if text == "" or text.lower() in {"n/a", "na", "-"}:
+    # the fix:
+    text = text.strip().replace(",", "").replace("$", "")
+    if text == "" or text.lower() in {"n/a", "na", "none", "-"}:
         return None
     try:
         return float(text)
@@ -13,5 +14,5 @@ def clean_number(text):
         return None
 
 
-def test_handles_currency_symbol():      # the bug report, as a test
+def test_handles_currency_symbol():  # the bug, as a test
     assert clean_number("$1,200.50") == 1200.5

@@ -77,6 +77,7 @@ virtualenv myenv
 **Different Ways to Create a Python Environment â€” 3. Using pyenv / pyenv-virtualenv (Manage Multiple Python Versions)**
 
 ```bash
+pyenv install 3.14.3
 pyenv virtualenv 3.14.3 myenv
 ```
 
@@ -101,11 +102,12 @@ poetry install
 **Different Ways to Create a Python Environment â€” 4. Using Poetry (Best for Modern Projects)**
 
 ```bash
-eval $(poetry env activate)                    # macOS, Linux, Git Bash, WSL
+eval $(poetry env activate)  # macOS, Linux, Git Bash, WSL
 
-Invoke-Expression (poetry env activate)        # Windows PowerShell
+Invoke-Expression (poetry env activate)  # PowerShell
 
-FOR /F "delims=" %i IN ('poetry env activate') DO %i    # Windows cmd.exe
+# Windows cmd.exe:
+FOR /F "delims=" %i IN ('poetry env activate') DO %i
 ```
 
 **Different Ways to Create a Python Environment â€” 5. Using Conda (Data Science / ML)**

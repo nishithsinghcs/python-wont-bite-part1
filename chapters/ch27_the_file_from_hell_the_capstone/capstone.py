@@ -149,7 +149,7 @@ for row in raw_rows:
         "customer": customer,
         "region": region.title(),
         "product": product,
-        "qty": int(qty),      # safe: rejected above unless already whole
+        "qty": int(qty),  # already whole; checked above
         "price": price,
         "revenue": round(qty * price, 2),
         "order_date": date,

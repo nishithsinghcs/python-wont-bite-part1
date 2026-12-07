@@ -9,4 +9,4 @@ person = {
 }
 
 print(person["name"])            # John
-print(person.get("country"))     # None - no error if the key is missing
+print(person.get("country"))  # None, not an error

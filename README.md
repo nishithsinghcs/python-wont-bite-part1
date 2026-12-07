@@ -16,7 +16,7 @@ checked automatically against that output.
 
 ## What's inside
 
-- **223 example files** in [`chapters/`](chapters), one folder per chapter
+- **224 example files** in [`chapters/`](chapters), one folder per chapter
 - **55 worked solutions** in [`solutions/`](solutions), matching the chapters
 - **4 projects** that build a real report from messy data (Chapters 18, 25, 26, 27)
 - **[`verify.py`](verify.py)**, which runs everything and compares it with the book
@@ -91,7 +91,7 @@ Those files start with a short block marked
 | 13 | [File Handling](chapters/ch13_file_handling) | 14 | [2](solutions/ch13_file_handling) |
 | | **Section IV. Error Handling and OOP** | | |
 | 14 | [Exception Handling](chapters/ch14_exception_handling) | 12 | [3](solutions/ch14_exception_handling) |
-| 15 | [Object-Oriented Programming (OOP)](chapters/ch15_object_oriented_programming_oop) | 12 | [2](solutions/ch15_object_oriented_programming_oop) |
+| 15 | [Object-Oriented Programming (OOP)](chapters/ch15_object_oriented_programming_oop) | 13 | [2](solutions/ch15_object_oriented_programming_oop) |
 | | **Section V. Working With Real Data** | | |
 | 16 | [The Shape of Real Data](chapters/ch16_the_shape_of_real_data) | 12 | [3](solutions/ch16_the_shape_of_real_data) |
 | 17 | [Cleaning Messy Data](chapters/ch17_cleaning_messy_data) | 8 | [3](solutions/ch17_cleaning_messy_data) |

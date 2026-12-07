@@ -3,9 +3,9 @@
 # Variable Naming Rules â€” Invalid Variable Names (These Are Syntax Errors)
 
 2age = 20              # starts with a number
-first-name = "Doe"     # hyphens not allowed (use an underscore)
+first-name = "Doe"  # hyphens are not allowed
 my variable = 50       # spaces not allowed
-class = "Math"         # reserved keyword (use class_ instead)
+class = "Math"     # reserved keyword (use class_ instead)
 for = 10               # reserved keyword
 def = "test"           # reserved keyword
 user@name = "test"     # special characters not allowed

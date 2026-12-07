@@ -10,4 +10,4 @@ def set_age(age):
 try:
     set_age(-5)
 except ValueError as e:
-    print("Rejected:", e)        # Rejected: Age cannot be negative
+    print("Rejected:", e)   # Age cannot be negative

@@ -5,7 +5,7 @@
 # helpers.py would hold this
 def clean_number(text):
     text = text.strip().replace(",", "")
-    if text == "" or text.lower() in {"n/a", "na", "-"}:
+    if text == "" or text.lower() in {"n/a", "na", "none", "-"}:
         return None
     try:
         return float(text)

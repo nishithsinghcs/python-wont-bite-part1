@@ -4,8 +4,8 @@
 
 products = ["pen", "book", "mug"]
 
-lengths = {p: len(p) for p in products}     # dict comprehension
-initials = {p[0] for p in products}         # set comprehension
+lengths = {p: len(p) for p in products}  # comprehension
+initials = {p[0] for p in products}    # set comprehension
 
 print(lengths)
 print(sorted(initials))

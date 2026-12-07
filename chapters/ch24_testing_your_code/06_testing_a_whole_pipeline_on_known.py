@@ -16,10 +16,11 @@ def revenue_by_region(rows):
 
 
 def test_known_answer():
+    # by hand: North is 10x2 + 5x4 = 40, South is 3x10 = 30
     rows = [
-        {"region": "North", "units": 10, "price": 2.0},   # 20
-        {"region": "North", "units": 5,  "price": 4.0},   # 20
-        {"region": "South", "units": 3,  "price": 10.0},  # 30
+        {"region": "North", "units": 10, "price": 2.0},
+        {"region": "North", "units": 5,  "price": 4.0},
+        {"region": "South", "units": 3,  "price": 10.0},
     ]
     assert revenue_by_region(rows) == {"North": 40.0, "South": 30.0}
 

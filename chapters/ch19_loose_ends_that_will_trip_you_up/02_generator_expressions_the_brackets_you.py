@@ -4,8 +4,8 @@
 
 numbers = [1, 2, 3, 4]
 
-as_list = [n * 2 for n in numbers]        # a list comprehension
-as_generator = (n * 2 for n in numbers)   # a generator expression
+as_list = [n * 2 for n in numbers]  # a list comprehension
+as_generator = (n * 2 for n in numbers)  # a generator
 
 print(as_list)
 print(as_generator)

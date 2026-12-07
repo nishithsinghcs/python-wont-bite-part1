@@ -4,7 +4,7 @@
 
 import sqlite3
 conn = sqlite3.connect(":memory:")
-conn.row_factory = sqlite3.Row          # rows behave like dictionaries
+conn.row_factory = sqlite3.Row  # rows act like dicts
 cur = conn.cursor()
 cur.execute("CREATE TABLE sales (region TEXT, units INTEGER)")
 cur.execute("INSERT INTO sales VALUES (?, ?)", ("North", 12))

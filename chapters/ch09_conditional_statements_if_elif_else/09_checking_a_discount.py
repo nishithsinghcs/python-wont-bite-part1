@@ -12,4 +12,4 @@ elif total > 200:
 else:
     discount = 0
 
-print(f"Discount: {discount * 100:.0f}%")    # Discount: 20%
+print(f"Discount: {discount * 100:.0f}%")  # Discount: 20%

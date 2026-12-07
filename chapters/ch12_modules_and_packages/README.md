@@ -65,7 +65,7 @@ myapp/
 
 ```python
 from .utils import helper
-from .submodule.loader import load_data
+from .data.loader import load_data
 ```
 
 **10. Real-Life Scenario: A Project Structure**

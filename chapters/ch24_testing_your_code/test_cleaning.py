@@ -6,7 +6,7 @@
 def clean_number(text):
     """Turn a messy numeric string into a float, or None if it cannot be done."""
     text = text.strip().replace(",", "")
-    if text == "" or text.lower() in {"n/a", "na", "-"}:
+    if text == "" or text.lower() in {"n/a", "na", "none", "-"}:
         return None
     try:
         return float(text)
